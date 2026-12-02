@@ -1,0 +1,11 @@
+{
+  "features": [
+    "Cash in for purchase, closing, rehab and holding costs, less any initial loan",
+    "Refinance loan from after repair value and loan-to-value, with the cash out after payoff and costs",
+    "Cash still tied up in the deal after the refinance",
+    "Monthly cash flow on the new mortgage with Canadian semi-annual compounding",
+    "Cash on cash return, shown as infinite once all your cash is back and the property still pays"
+  ],
+  "how": "Cash in is `purchase + closing + rehab + holding - initial loan`. New loan is `ARV x LTV`. Cash out is `new loan - initial loan - refinance costs`. Cash left is `cash in - cash out`. Cash on cash is `12 x monthly cash flow / cash left`, where the monthly payment uses the monthly rate `(1 + rate / 2)^(2/12) - 1`.",
+  "topics": ["brrrr", "real-estate", "rental-property", "refinance", "personal-finance"]
+}
